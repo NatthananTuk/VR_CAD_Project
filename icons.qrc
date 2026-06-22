@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/Icons"/>
+    <qresource prefix="/">
+        <file>Icons/fileopen.png</file>
+        <file>Icons/filesave.png</file>
+        <file>Icons/help.png</file>
+        <file>Icons/print.png</file>
+        <file>Icons/startVR.png</file>
+        <file>Icons/stopVR.png</file>
+        <file>Icons/vr.png</file>
+        <file>Icons/Delete.png</file>
+    </qresource>
+</RCC>
